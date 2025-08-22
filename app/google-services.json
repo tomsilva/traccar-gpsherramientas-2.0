@@ -1,0 +1,263 @@
+{
+  "project_info": {
+    "project_number": "721613818553",
+    "firebase_url": "https://sst-rastreo2.firebaseio.com",
+    "project_id": "sst-rastreo2",
+    "storage_bucket": "sst-rastreo2.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:721613818553:android:040b9b6d5b3f60ef122968",
+        "android_client_info": {
+          "package_name": "com.herramientasgps.lite20"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "721613818553-j77tgpsj8j6lkpv55oqcoc1rhlp877i0.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDFqIE5iYBLTnRYob4LHPAkOK_aUueLQ8o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "721613818553-j77tgpsj8j6lkpv55oqcoc1rhlp877i0.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "721613818553-3lfc8c0haetmlfjk54146lbvtmjba2ra.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.rastreo.satelital.gps"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:721613818553:android:dd65bde847ff33ff122968",
+        "android_client_info": {
+          "package_name": "com.maxinc.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "721613818553-j77tgpsj8j6lkpv55oqcoc1rhlp877i0.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDFqIE5iYBLTnRYob4LHPAkOK_aUueLQ8o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "721613818553-j77tgpsj8j6lkpv55oqcoc1rhlp877i0.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "721613818553-3lfc8c0haetmlfjk54146lbvtmjba2ra.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.rastreo.satelital.gps"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:721613818553:android:4e5c0aeaa328af51122968",
+        "android_client_info": {
+          "package_name": "com.rassatel.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "721613818553-j77tgpsj8j6lkpv55oqcoc1rhlp877i0.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDFqIE5iYBLTnRYob4LHPAkOK_aUueLQ8o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "721613818553-j77tgpsj8j6lkpv55oqcoc1rhlp877i0.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "721613818553-3lfc8c0haetmlfjk54146lbvtmjba2ra.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.rastreo.satelital.gps"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:721613818553:android:d7ad34268b7f50cf122968",
+        "android_client_info": {
+          "package_name": "com.sesotec.lite20"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "721613818553-j77tgpsj8j6lkpv55oqcoc1rhlp877i0.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDFqIE5iYBLTnRYob4LHPAkOK_aUueLQ8o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "721613818553-j77tgpsj8j6lkpv55oqcoc1rhlp877i0.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "721613818553-3lfc8c0haetmlfjk54146lbvtmjba2ra.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.rastreo.satelital.gps"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:721613818553:android:6f20a113440d7e84122968",
+        "android_client_info": {
+          "package_name": "com.sesotec.traccar_lite01"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "721613818553-j77tgpsj8j6lkpv55oqcoc1rhlp877i0.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDFqIE5iYBLTnRYob4LHPAkOK_aUueLQ8o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "721613818553-j77tgpsj8j6lkpv55oqcoc1rhlp877i0.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "721613818553-3lfc8c0haetmlfjk54146lbvtmjba2ra.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.rastreo.satelital.gps"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:721613818553:android:eb6f121dabcb9b0d",
+        "android_client_info": {
+          "package_name": "com.sst.rastreosatelital"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "721613818553-j77tgpsj8j6lkpv55oqcoc1rhlp877i0.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDFqIE5iYBLTnRYob4LHPAkOK_aUueLQ8o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "721613818553-j77tgpsj8j6lkpv55oqcoc1rhlp877i0.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "721613818553-3lfc8c0haetmlfjk54146lbvtmjba2ra.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.rastreo.satelital.gps"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:721613818553:android:6f7d85b92c4e772c122968",
+        "android_client_info": {
+          "package_name": "com.viveseg.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "721613818553-j77tgpsj8j6lkpv55oqcoc1rhlp877i0.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDFqIE5iYBLTnRYob4LHPAkOK_aUueLQ8o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "721613818553-j77tgpsj8j6lkpv55oqcoc1rhlp877i0.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "721613818553-3lfc8c0haetmlfjk54146lbvtmjba2ra.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.rastreo.satelital.gps"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
